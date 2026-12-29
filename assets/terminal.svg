@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="270" viewBox="0 0 850 270" role="img" aria-labelledby="title desc">
+  <title id="title">Mayank's terminal</title>
+  <desc id="desc">Terminal showing developer identity, interests and current mission.</desc>
+  <rect x="1" y="1" width="848" height="268" rx="16" fill="#0b0f17" stroke="#30363d" stroke-width="2"/>
+  <path d="M2 49H848" stroke="#30363d"/>
+  <circle cx="28" cy="25" r="7" fill="#ff5f57"/>
+  <circle cx="52" cy="25" r="7" fill="#febc2e"/>
+  <circle cx="76" cy="25" r="7" fill="#28c840"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="17">
+    <text x="30" y="87" fill="#38bdf8">mayank@github</text><text x="175" y="87" fill="#94a3b8">~ $</text><text x="210" y="87" fill="#e2e8f0">whoami</text>
+    <text x="30" y="115" fill="#4ade80">Mayank Belchandan</text>
+    <text x="30" y="157" fill="#38bdf8">mayank@github</text><text x="175" y="157" fill="#94a3b8">~ $</text><text x="210" y="157" fill="#e2e8f0">cat interests.txt</text>
+    <text x="30" y="185" fill="#38bdf8">Java Backend   Secure Systems   Distributed Systems   AI</text>
+    <text x="30" y="227" fill="#38bdf8">mayank@github</text><text x="175" y="227" fill="#94a3b8">~ $</text><text x="210" y="227" fill="#e2e8f0">uptime</text>
+    <text x="30" y="253" fill="#94a3b8">Building secure &amp; reliable software</text>
+  </g>
+</svg>

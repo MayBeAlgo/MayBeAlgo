@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="290" viewBox="0 0 850 290" role="img" aria-labelledby="title desc">
+  <title id="title">Developer status</title>
+  <desc id="desc">Name, role, education and current focus.</desc>
+  <rect x="1" y="1" width="848" height="288" rx="16" fill="#0b0f17" stroke="#30363d" stroke-width="2"/>
+  <text x="425" y="43" text-anchor="middle" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="4">STATUS</text>
+  <path d="M32 61H818" stroke="#30363d"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">
+    <g fill="#94a3b8">
+      <text x="48" y="105">Name</text><text x="48" y="153">Role</text><text x="48" y="201">Education</text><text x="48" y="249">Focus</text>
+    </g>
+    <g fill="#e2e8f0" font-weight="600">
+      <text x="235" y="105">Mayank Belchandan</text>
+      <text x="235" y="153">Java Backend Developer</text>
+      <text x="235" y="201">B.Tech CSE (AI) · 2023–2027</text>
+      <text x="235" y="249">Spring Boot, Apache Kafka &amp; GSoC 2027</text>
+    </g>
+  </g>
+  <path d="M32 121H818M32 169H818M32 217H818" stroke="#30363d" stroke-opacity=".8"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="180" viewBox="0 0 850 180" role="img" aria-labelledby="title desc">
+  <title id="title">Systems — Backend and Security</title>
+  <desc id="desc">A cinematic crimson and black banner with glowing geometric emblems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a0505"/><stop offset=".52" stop-color="#09090b"/><stop offset="1" stop-color="#1a0505"/>
+    </linearGradient>
+    <filter id="redGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="850" height="180" rx="14" fill="url(#bg)"/>
+  <path d="M35 30H815M35 150H815" stroke="#7f1d1d" stroke-opacity=".6"/>
+  <g fill="none" stroke="#ef4444" stroke-width="1.8" filter="url(#redGlow)">
+    <circle cx="92" cy="90" r="27"/><circle cx="92" cy="90" r="15"/><path d="M92 52V128M54 90H130M65 63L119 117M119 63L65 117"/>
+    <path d="M758 62L785 90L758 118L731 90Z"/><path d="M758 72V108M740 90H776"/>
+  </g>
+  <text x="425" y="92" text-anchor="middle" fill="#fb923c" font-family="Georgia,serif" font-size="42" font-weight="700" letter-spacing="10">SYSTEMS</text>
+  <text x="425" y="121" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace,monospace" font-size="10" letter-spacing="6">BACKEND &amp; SECURITY</text>
+</svg>

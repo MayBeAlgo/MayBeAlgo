@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-labelledby="title desc">
+  <title id="title">A friendly robot says hi</title>
+  <desc id="desc">A minimalist line-art robot waves beside a glowing cyan hi.</desc>
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(285 18)" stroke="#64748b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#111827">
+    <path d="M105 28V10M96 10H114" fill="none"/>
+    <rect x="35" y="35" width="140" height="112" rx="25"/>
+    <path d="M35 67H175" stroke="#334155"/>
+    <circle cx="76" cy="91" r="9" fill="#38bdf8" stroke="none"/>
+    <circle cx="134" cy="91" r="9" fill="#38bdf8" stroke="none"/>
+    <path d="M78 119Q105 137 132 119" fill="none"/>
+    <path d="M35 91L8 109L-4 93" fill="none"/>
+    <path d="M175 88L207 61L220 40" fill="none"/>
+    <path d="M208 61L225 54L230 37L216 29L202 39Z" fill="#111827"/>
+    <path d="M70 147L63 178H147L140 147" fill="none"/>
+    <path d="M80 178V192M130 178V192" fill="none"/>
+  </g>
+  <text x="535" y="111" fill="#67e8f9" font-family="ui-monospace,monospace" font-size="48" font-weight="700" filter="url(#glow)">hi</text>
+  <text x="425" y="229" text-anchor="middle" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="1">thanks for stopping by.</text>
+</svg>
