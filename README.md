@@ -23,9 +23,6 @@
 
 </div>
 
-
-**Curious by nature. Building with intent.**
-
 <img src="https://komarev.com/ghpvc/?username=MayBeAlgo&label=visitors&color=0891b2&style=flat-square" alt="Profile visitors"/>
 
 </div>
